@@ -15,8 +15,13 @@ var SHELL = [
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
-    caches.open(CACHE).then(function (cache) { return cache.addAll(SHELL); })
-      .then(function () { return self.skipWaiting(); })
+    caches.open(CACHE).then(function (cache) {
+      /* Add shell files one by one so a single missing asset cannot
+         block the whole service worker from installing. */
+      return Promise.all(SHELL.map(function (path) {
+        return cache.add(path).catch(function () { /* asset not deployed yet */ });
+      }));
+    }).then(function () { return self.skipWaiting(); })
   );
 });
 
