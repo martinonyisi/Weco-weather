@@ -7,7 +7,7 @@ last saved forecast.
 
 **Live:** https://weco.husli.online
 
-## Version 2.0 (current)
+## Version 2.1 (current)
 
 Complete frontend rebuild:
 
@@ -27,7 +27,7 @@ Complete frontend rebuild:
 - **Default place:** last viewed → Nsukka. Geolocation is only requested when
   you tap "My location" (or silently if permission was already granted).
 - **PWA:** real 192/512/maskable/apple-touch icons generated from the WeCo
-  logo, versioned service-worker cache (`weco-v2`), install button hidden
+  logo, versioned service-worker cache (`weco-v3`), install button hidden
   after install and on iOS.
 - **SEO:** canonical `https://weco.husli.online`, real 1200×630 OG image,
   JSON-LD, sitemap, robots, clean URLs (`/privacy`, `/terms`).
