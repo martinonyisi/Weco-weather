@@ -265,3 +265,19 @@ h2{font-size:1.35rem; letter-spacing:.01em}
 .malt-float:focus-visible{outline:3px solid #f2cd72;outline-offset:2px}
 @media (max-width:640px){.malt-float{right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:9px 13px;font-size:13px}}
 @media (prefers-reduced-motion:reduce){.malt-float{transition:none}.malt-float:hover{transform:none}}
+
+/* Mobile header: single row, brand left, unit toggle then theme toggle far right (no nav links on this site) */
+.topbar{flex-wrap:nowrap}
+.brand{flex:1 1 auto}
+.brand-text{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.top-actions{gap:7px}
+.icon-btn{width:44px;height:44px;flex:none}
+.unit-btn{min-height:44px;min-width:44px;padding:9px 12px}
+#installBtn{min-height:44px}
+@media (max-width:560px){
+  .topbar{gap:8px}
+  .brand{gap:8px}
+  .install-label{display:none}
+  #installBtn{width:44px;padding:0;justify-content:center}
+  .unit-btn{padding:9px 10px}
+}
