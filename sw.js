@@ -1,6 +1,6 @@
 /* Weco Weather v2.1 service worker — versioned cache, shell precache,
    API runtime cache (network-first, cache fallback labelled by the app). */
-var CACHE = 'weco-v3';
+var CACHE = 'weco-v4';
 var SHELL = [
   '/',
   '/css/style.css',

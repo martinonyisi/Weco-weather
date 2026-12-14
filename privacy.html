@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Privacy Policy — Weco Weather</title>
-<meta name="description" content="Weco Weather privacy: no accounts, no tracking, saved places stay on your device.">
+<meta name="description" content="Weco Weather privacy: no accounts, cookieless aggregate visit counting, saved places stay on your device.">
 <link rel="canonical" href="https://weco.husli.online/privacy">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#081120">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Weco Weather">
 <meta property="og:title" content="Privacy Policy — Weco Weather">
-<meta property="og:description" content="Weco Weather privacy: no accounts, no tracking, saved places stay on your device.">
+<meta property="og:description" content="Weco Weather privacy: no accounts, cookieless aggregate visit counting, saved places stay on your device.">
 <meta property="og:url" content="https://weco.husli.online/privacy">
 <meta property="og:image" content="https://weco.husli.online/assets/og-image.png">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
@@ -21,6 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/style.css">
 <script>try{var t=localStorage.getItem('weco.theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
+<script defer src="https://analytics.husli.online/tracker.js" data-site="weco"></script>
 </head>
 <body>
 <div class="sky" aria-hidden="true"><span class="glow glow-a"></span><span class="glow glow-b"></span></div>
@@ -44,12 +45,14 @@
 <h2>Weather data provider</h2>
 <p>Forecasts, air quality and place search come from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo.com</a>. When your browser requests a forecast, Open-Meteo receives the coordinates being queried and standard request information (such as your IP address), under their own privacy policy. Air quality and dust figures are modelled data, not measurements from a sensor near you.</p>
 <h2>Analytics, ads and tracking</h2>
-<p>There are none: no analytics, no advertising, no tracking cookies. The hosting provider may keep standard server logs for security and reliability.</p>
+<p>There is no advertising and there are no tracking cookies. Visit counting uses Husli Analytics, described below. The hosting provider may keep standard server logs for security and reliability.</p>
 <h2>External links</h2>
 <p>Links to NiMet, the developer's page and the "Buy me a malt" support page open external sites with their own privacy policies.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the updated version will appear on this page with a new effective date.</p>
 
+<h2>Visit counting</h2>
+<p>This site uses Husli Analytics, a cookieless aggregate analytics service run by Husli, to count pageviews in aggregate. It does not use cookies and does not collect personal data. If your browser sends a Do Not Track signal, nothing is sent.</p>
 </main>
 <footer class="footer glass">
   <p><strong>Weco Weather</strong> · Weather. Connected.</p>
@@ -57,7 +60,7 @@
   <a href="https://founder.husli.online" target="_blank" rel="noopener">Developer</a> ·
   <a href="https://buymeamalt.com/@martony" target="_blank" rel="noopener">Buy me a malt</a></p>
   <p class="footer-small">Weather data by <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)</p>
-  <p class="footer-small">Weco Weather v2.1 · Built by Martin Oluebubechukwu Onyisi, founder of Husli</p>
+  <p class="footer-small">Weco Weather v2.1.1 · Built by Martin Oluebubechukwu Onyisi, founder of Husli</p>
 </footer>
 <a class="malt-float" href="https://buymeamalt.com/@martony" target="_blank" rel="noopener" aria-label="Buy me a malt"><span aria-hidden="true">🥤</span>Buy me a malt</a>
 </body>
